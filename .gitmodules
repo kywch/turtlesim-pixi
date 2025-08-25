@@ -1,0 +1,3 @@
+[submodule "src/better_launch"]
+	path = src/better_launch
+	url = https://github.com/dfki-ric/better_launch.git
